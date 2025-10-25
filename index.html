@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مبادرة شخصيات عظيمة — الإمارات</title>
+    <meta name="description" content="مبادرة شخصيات عظيمة أثرت في تاريخ دولة الإمارات العربية المتحدة" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand">
+          <strong>مبادرة شخصيات عظيمة</strong>
+          <span class="brand-sub">أثرت في تاريخ دولة الإمارات العربية المتحدة</span>
+        </div>
+        <div class="controls">
+          <input id="search" type="search" placeholder="ابحث بالاسم أو الدور أو الأثر" aria-label="بحث" />
+          <select id="category" aria-label="فلترة حسب الفئة">
+            <option value="الكل">الكل</option>
+            <option value="القيادة">القيادة</option>
+            <option value="العلوم">العلوم</option>
+            <option value="الثقافة">الثقافة</option>
+            <option value="التعليم">التعليم</option>
+            <option value="التراث">التراث</option>
+          </select>
+          <select id="sort" aria-label="ترتيب">
+            <option value="الاسم">الاسم</option>
+            <option value="التأثير">التأثير</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1>قصص ملهمة تصنع مستقبلاً واعداً</h1>
+            <p>
+              تستعرض هذه المبادرة شخصيات إماراتية وعربية أثّرت في مسيرة الدولة عبر القيادة والعلوم والثقافة والتعليم والتراث.
+              المحتوى قابل للتوسّع، ويمكن إضافة سير ذاتية وروابط مصادر وصور أرشيفية.
+            </p>
+            <div class="hero-tags" id="hero-tags"></div>
+          </div>
+          <div class="hero-media">
+            <img src="1.jpg" alt="الإمارات" />
+            <div class="hero-badge">1971 → اليوم</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="section-head">
+          <h2>شخصيات المبادرة</h2>
+          <span class="muted" id="results-count">—</span>
+        </div>
+        <div id="cards" class="cards"></div>
+      </section>
+
+     
+
+      <section class="container">
+        <h2>مصادر واقتراحات تطوير</h2>
+        <ul class="bullets">
+          <li>إضافة صفحة تفصيلية لكل شخصية تتضمن سيرة، صور، وفيديو.</li>
+          <li>إتاحة تحميل كتيّب PDF تعريفي بالمبادرة للمدارس.</li>
+          <li>ربط المحتوى بخرائط تفاعلية للمواقع التاريخية داخل الإمارات.</li>
+          <li>تجهيز نموذج ترشيح شخصيات جديدة يرسله الطلاب والمعلمون.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> — مبادرة شخصيات عظيمة</span>
+        <span class="muted">صُمّم لأغراض تعليمية</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
